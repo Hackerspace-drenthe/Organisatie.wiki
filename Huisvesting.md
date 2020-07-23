@@ -5,4 +5,4 @@ Op deze pagina vind je wat kapstokken wat betreft zaken rond de locatie.
 ### Herontwikkelingspanden van de gemeente
 Er is contact opgenomen met Gemeente Emmen of deze een pand beschikbaar heeft ter herontwikkeling.
 De bijkomstige subsidie zou ons kunnen helpen op te starten; https://gemeente.emmen.nl/planontwikkelingsubsidie
-- door @nlenlited.
+_door @nlenlited._
